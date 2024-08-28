@@ -13,9 +13,9 @@
 - [Event API 문서](https://github.com/f-lab-edu/family/wiki/Event-API-%EB%AC%B8%EC%84%9C)
 - [Week Theme API 문서](https://github.com/f-lab-edu/family/wiki/Week-Theme-API-%EB%AC%B8%EC%84%9C)
 
-# API 호출 흐름 관련 문서
+# API 호출 시나리오
 
-- [API 호출](https://github.com/f-lab-edu/family/wiki/API-%ED%98%B8%EC%B6%9C-%ED%9D%90%EB%A6%84-%EA%B4%80%EB%A0%A8-%EB%AC%B8%EC%84%9C)
+- [API 호출 시나리오](https://github.com/f-lab-edu/family/wiki/API-%EA%B0%84%EC%9D%98-%ED%9D%90%EB%A6%84-%EB%B0%8F-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
 
 # 벤치 마킹
 
