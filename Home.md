@@ -15,6 +15,17 @@
 
 # API 문서
 
+API 설계시 각 Model 들을 독립적으로 보고 Model 중심으로 설계하였습니다.
+
+예를 들어 question과 관계를 맺고 있는 answer 를 조회하는 endpoint의 경우
+
+`Endpoint: /api/v1/answers?questionToken=qun_eaklioyvsa`
+와 같이 설정하였습니다.
+
+다른 대안은 `/api/v1/question/{questionToken}/answers` 로 할 수 있습니다.
+
+하지만 위와 같이 설계한 이유는 answer 과 question을 각기 다른 독립적인 Model로 생각하여 answer로 접근하는 것이 적절하다고 생각하였기 때문입니다.
+
 - [Question API 문서](https://github.com/f-lab-edu/family/wiki/Question-API-%EB%AC%B8%EC%84%9C)
 - [Answer API 문서](https://github.com/f-lab-edu/family/wiki/Answer-API-%EB%AC%B8%EC%84%9C)
 - [Event API 문서](https://github.com/f-lab-edu/family/wiki/Event-API-%EB%AC%B8%EC%84%9C)
