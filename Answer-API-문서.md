@@ -58,7 +58,7 @@ Endpoint: /api/v1/answers?questionToken=qun_eaklioyvsa
 ### Response
 
 ```
-HTTP/1.1 201 OK
+HTTP/1.1 200 OK
 Content-Type: application/json
 
 {
