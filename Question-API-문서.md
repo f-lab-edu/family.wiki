@@ -140,3 +140,53 @@ Content-Type: application/json
 |`data.questionList[].title`|`String`|질문 내용|
 |`data.questionList[].createdAt`|`String`|질문 생성 시간|
 |`data.questionList[].modifiedAt`|`String`|질문 수정 시간|
+
+<br>
+
+## 질문 검색
+
+### Request
+
+```
+Method: GET
+Endpoint: /api/v1/questions/search?keyword="검색어"
+```
+
+### Request Parameters
+
+|Parameter|Description|
+|:---:|:---:|
+|`keyword`|검색어|
+
+### Response
+
+```
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+    "code" : 200,
+    "message" : "요청에 성공하셨습니다.",
+    "data" : {
+        "questionList" : [ {
+            "questionToken" : "qun_ekjhasdiuh",
+            "title" : "제목",
+            "createdAt" : "2024-08-28T00:00:00"
+            "modifiedAt" : "2024-08-28T00:00:00"
+            },
+            ...
+    ]
+  }
+}
+```
+
+### Response Fields
+
+|Path|Type|Description|
+|:---:|:---:|:---:|
+|`code`|`Number`|결과 코드|
+|`message`|`String`|결과 메세지|
+|`data.questionList[].questionToken`|`String`|질문 대체키|
+|`data.questionList[].title`|`String`|질문 내용|
+|`data.questionList[].createdAt`|`String`|질문 생성 시간|
+|`data.questionList[].modifiedAt`|`String`|질문 수정 시간|
