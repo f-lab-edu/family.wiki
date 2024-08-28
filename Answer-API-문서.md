@@ -89,8 +89,8 @@ Content-Type: application/json
 |`data.answerList[].userToken`|`String`|답변 작성자 대체키|
 |`data.answerList[].orderNumber`|`String`|댓글 순서 번호|
 |`data.answerList[].content`|`String`|답변 내용|
-|`data.answerList[].createdAt`|`String`|댓글 생성 시간|
-|`data.answerList[].modifiedAt`|`String`|댓글 수정 시간|
+|`data.answerList[].createdAt`|`Date`|댓글 생성 시간|
+|`data.answerList[].modifiedAt`|`Date`|댓글 수정 시간|
 
 
 <br>
