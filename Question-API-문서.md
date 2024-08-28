@@ -65,7 +65,7 @@ Content-Type: application/json
     "message" : "요청에 성공하셨습니다.",
     "data" : {
         "title" : "제목",
-        "commentList" : [ {
+        "answerList" : [ {
             "userToken" : "usr_ekjhasdiuh",
             "orderNumber" : 1,
             "content" : "댓글 내용1"
@@ -85,11 +85,11 @@ Content-Type: application/json
 |`code`|`Number`|결과 코드|
 |`message`|`String`|결과 메세지|
 |`data.title`|`String`|질문 제목|
-|`data.commentList[].userToken`|`String`|댓글 작성자 대체키|
-|`data.commentList[].orderNumber`|`String`|댓글 순서 번호|
-|`data.commentList[].content`|`String`|댓글 내용|
-|`data.commentList[].createdAt`|`String`|댓글 생성 시간|
-|`data.commentList[].modifiedAt`|`String`|댓글 수정 시간|
+|`data.answerList[].userToken`|`String`|댓글 작성자 대체키|
+|`data.answerList[].orderNumber`|`String`|댓글 순서 번호|
+|`data.answerList[].content`|`String`|답변 내용|
+|`data.answerList[].createdAt`|`String`|댓글 생성 시간|
+|`data.answerList[].modifiedAt`|`String`|댓글 수정 시간|
 
 <br>
 
