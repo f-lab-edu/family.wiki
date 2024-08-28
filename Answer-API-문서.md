@@ -11,6 +11,7 @@ Endpoint: /api/v1/answers
 
 |Parameter|Description|
 |:---:|:---:|
+|`userToken`|유저 대체키|
 |`questionToken`|질문 대체키|
 |`content`|답변 내용|
 
