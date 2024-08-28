@@ -17,11 +17,11 @@ Endpoint: /api/v1/questions?questionType=family
 ### Response
 
 ```
-HTTP/1.1 201 OK
+HTTP/1.1 201 Created
 Content-Type: application/json
 
 {
-    "code" : 200,
+    "code" : 201,
     "message" : "요청에 성공하셨습니다.",
     "data" : {
         "questionToken" : String
