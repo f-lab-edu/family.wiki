@@ -88,8 +88,8 @@ Content-Type: application/json
 |`data.answerList[].userToken`|`String`|댓글 작성자 대체키|
 |`data.answerList[].orderNumber`|`String`|댓글 순서 번호|
 |`data.answerList[].content`|`String`|답변 내용|
-|`data.answerList[].createdAt`|`String`|댓글 생성 시간|
-|`data.answerList[].modifiedAt`|`String`|댓글 수정 시간|
+|`data.answerList[].createdAt`|`Date`|댓글 생성 시간|
+|`data.answerList[].modifiedAt`|`Date`|댓글 수정 시간|
 
 <br>
 
@@ -138,8 +138,8 @@ Content-Type: application/json
 |`message`|`String`|결과 메세지|
 |`data.questionList[].questionToken`|`String`|질문 대체키|
 |`data.questionList[].title`|`String`|질문 내용|
-|`data.questionList[].createdAt`|`String`|질문 생성 시간|
-|`data.questionList[].modifiedAt`|`String`|질문 수정 시간|
+|`data.questionList[].createdAt`|`Date`|질문 생성 시간|
+|`data.questionList[].modifiedAt`|`Date`|질문 수정 시간|
 
 <br>
 
@@ -188,5 +188,5 @@ Content-Type: application/json
 |`message`|`String`|결과 메세지|
 |`data.questionList[].questionToken`|`String`|질문 대체키|
 |`data.questionList[].title`|`String`|질문 내용|
-|`data.questionList[].createdAt`|`String`|질문 생성 시간|
-|`data.questionList[].modifiedAt`|`String`|질문 수정 시간|
+|`data.questionList[].createdAt`|`Date`|질문 생성 시간|
+|`data.questionList[].modifiedAt`|`Date`|질문 수정 시간|
