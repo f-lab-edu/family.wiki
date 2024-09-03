@@ -12,15 +12,15 @@
 
 ```
 Method: POST
-Endpoint: /api/v1/questions?questionType=family
+Endpoint: /api/v1/questions
 ```
 
-### Request Parameters
+### Request Body
 
-|Parameter|Description|
+|Key|Description|
 |:---:|:---:|
 |`question`|질문|
-|`questionType`|질문 타입|
+|`questionType`|질문 타입 Family, Member|
 
 ### Response
 
@@ -56,7 +56,7 @@ Method: GET
 Endpoint: /api/v1/questions/{questionToken}
 ```
 
-### Request Parameters
+### Request PathVariable
 
 |Parameter|Description|
 |:---:|:---:|
@@ -110,7 +110,7 @@ Method: GET
 Endpoint: /api/v1/questions
 ```
 
-### Request Parameters
+### Request
 
 |Parameter|Description|
 |:---:|:---:|
