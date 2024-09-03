@@ -7,9 +7,9 @@ Method: POST
 Endpoint: /api/v1/events
 ```
 
-### Request Parameters
+### Request Body
 
-|Parameter|Description|
+|Key|Description|
 |:---:|:---:|
 |`userToken`|유저 대체키|
 |`content`|이벤트 내용|
@@ -51,7 +51,7 @@ Method: POST
 Endpoint: /api/v1/events
 ```
 
-### Request Parameters
+### Request Body
 
 |Parameter|Description|
 |:---:|:---:|
