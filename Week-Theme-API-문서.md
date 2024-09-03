@@ -19,9 +19,9 @@ Method: GET
 Endpoint: /api/v1/themes
 ```
 
-### Request Parameters
+### Request Body
 
-|Parameter|Description|
+|Key|Description|
 |:---:|:---:|
 |`userToken`|유저 대체키|
 |`themeToken`|테마 대체키|
@@ -66,9 +66,9 @@ Method: GET
 Endpoint: /api/v1/themes/{themeToken}
 ```
 
-### Request Parameters
+### Request Body
 
-|Parameter|Description|
+|Key|Description|
 |:---:|:---:|
 |`userToken`|유저 대체키|
 |`themeToken`|테마 대체키|
@@ -107,9 +107,9 @@ Method: POST
 Endpoint: /api/v1/themes/comment
 ```
 
-### Request Parameters
+### Request Body
 
-|Parameter|Description|
+|Key|Description|
 |:---:|:---:|
 |`userToken`|유저 대체키|
 |`themeToken`|테마 대체키|
@@ -149,9 +149,9 @@ Method: GET
 Endpoint: /api/v1/themes/comment?themeToken=thm_alkjsdfoi
 ```
 
-### Request Parameters
+### Request Body
 
-|Parameter|Description|
+|Key|Description|
 |:---:|:---:|
 |`userToken`|유저 대체키|
 |`themeToken`|테마 대체키|
