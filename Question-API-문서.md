@@ -58,7 +58,7 @@ Endpoint: /api/v1/questions/{questionToken}
 
 ### Request PathVariable
 
-|Parameter|Description|
+|Value|Description|
 |:---:|:---:|
 |`questionToken`|질문 대체키|
 
