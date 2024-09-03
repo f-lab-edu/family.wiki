@@ -15,9 +15,9 @@ Method: POST
 Endpoint: /api/v1/answers
 ```
 
-### Request Parameters
+### Request Body
 
-|Parameter|Description|
+|Value|Description|
 |:---:|:---:|
 |`userToken`|유저 대체키|
 |`questionToken`|질문 대체키|
