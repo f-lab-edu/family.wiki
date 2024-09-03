@@ -30,7 +30,7 @@ API 설계시 각 Model 들을 독립적으로 보고 Model 중심으로 설계�
 - [Answer API 문서](https://github.com/f-lab-edu/family/wiki/Answer-API-%EB%AC%B8%EC%84%9C)
 - [Event API 문서](https://github.com/f-lab-edu/family/wiki/Event-API-%EB%AC%B8%EC%84%9C)
 - [Week Theme API 문서](https://github.com/f-lab-edu/family/wiki/Week-Theme-API-%EB%AC%B8%EC%84%9C)
-
+- [Video Call API 문서](https://github.com/f-lab-edu/family/wiki/Video-Call-API-%EB%AC%B8%EC%84%9C)
 # API 호출 시나리오
 
 - [API 호출 시나리오](https://github.com/f-lab-edu/family/wiki/API-%EA%B0%84%EC%9D%98-%ED%9D%90%EB%A6%84-%EB%B0%8F-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
